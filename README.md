@@ -21,4 +21,5 @@ Amazon.co.jp のスポンサー広告・プロモーション枠を非表示に�
 ## 補足
 
 - 対象は `https://www.amazon.co.jp/*` のみ
-- 非表示にする要素は `myadblock/content_script.js` のセレクタで指定している。`none()` 内の `background-color` 行を有効にし `display: none` の行をコメントアウトすると、非表示の代わりにピンク色で表示して確認できる
+- Chrome 105 以降が必要（CSS の `:has()` を使用）
+- 非表示にする要素は `myadblock/content.css` のセレクタで指定している。`display: none !important;` の行をコメントアウトし `background-color` の行を有効にすると、非表示の代わりにピンク色で表示して確認できる
