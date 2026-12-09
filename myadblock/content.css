@@ -1,0 +1,37 @@
+@charset "UTF-8";
+
+/*
+ * Amazon.co.jp のスポンサー広告・プロモーション枠を非表示にする。
+ *
+ * 動作確認用: 下の `display: none !important;` をコメントアウトし、
+ * `background-color` の行を有効にすると、非表示の代わりにピンク色で表示される。
+ */
+
+/* 要素そのものを非表示 */
+.AdHolder,
+[data-feature-name="heroQuickPromo"],
+[cel_widget_id="MultiBrandCreativeDesktopCombined"],
+[data-component-type="s-ads-metrics"],
+[data-feature-name="sims-themis-sponsored-products-2"],
+#ape_Detail_ad-endcap-1_Glance_placement,
+#cr-ADPlaceholder,
+#ape_Detail_dp-ads-center-promo_Desktop_placement,
+#amsDetailRight_feature_div,
+#px-profile_feature_div,
+.acswidget,
+
+/* 広告ラベルを含む親要素を非表示 */
+.s-result-item:has(.s-widget-sponsored-label-text),
+.s-result-item:has(.puis-sponsored-label-text),
+.s-result-item:has([data-form-header-text="フィードバックを残す"]),
+#similarities_feature_div:has([aria-label="スポンサー広告にフィードバックを残す"]),
+#discovery-and-inspiration_feature_div:has([aria-label="スポンサー広告にフィードバックを残す"]),
+.apb-default-slot:has([aria-label="スポンサー広告にフィードバックを残す"]),
+#percolate-ui-ilm_div:has([aria-label="スポンサー広告にフィードバックを残す"]),
+#similarities_feature_div:has(.sp_detail_sponsored_label),
+#sp_detail_thematic-cfv:has(.sp_desktop_sponsored_label),
+#similarities_feature_div:has(.sp_desktop_sponsored_label),
+.s-widget-container:has(.s-ad-feedback-link) {
+  display: none !important;
+  /* background-color: lightpink !important; */
+}

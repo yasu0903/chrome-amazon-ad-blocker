@@ -1,12 +1,13 @@
 {
-    "manifest_version": 3,
-    "name": "myadblock",
-    "description": "",
-    "version": "1.0",
-    "content_scripts": [{
-        "matches": [
-            "https://www.amazon.co.jp/*"
-        ],
-        "js": ["jquery-3.7.1.min.js", "content_script.js"]
-      }]
+  "manifest_version": 3,
+  "name": "myadblock",
+  "description": "Amazon.co.jp のスポンサー広告・プロモーション枠を非表示にします",
+  "version": "2.0",
+  "minimum_chrome_version": "105",
+  "content_scripts": [
+    {
+      "matches": ["https://www.amazon.co.jp/*"],
+      "css": ["content.css"]
+    }
+  ]
 }
